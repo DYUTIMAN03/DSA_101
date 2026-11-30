@@ -14,8 +14,8 @@ public:
         return NULL;
     }
 
-    ListNode* mergeTwoLists(ListNode* list1, ListNode* list2) {
-        return mergeTwoSortedLists(list1, list2);
+    ListNode* mergeTwoLists(ListNode* l1, ListNode* l2) {
+        return mergeTwoSortedLists(l1, l2);
     }
 };
 
