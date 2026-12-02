@@ -41,3 +41,24 @@ public:
         return minWindow == INT_MAX ? "" : s.substr(minStart, minWindow);
     }
 };
+
+/*
+Approach:
+1. Store the frequency of every character in t using a map.
+2. Expand the window using j.
+3. If s[j] is a required character, decrease requiredCount.
+4. Decrease its frequency in the map.
+5. When requiredCount becomes 0, the window contains all characters of t.
+6. Update the minimum window length and starting position.
+7. Shrink the window from the left using i.
+8. If removing a character makes the window invalid,
+   increase requiredCount.
+9. Continue until j reaches the end.
+
+TC: O(n log k + m log k)
+SC: O(k)
+
+n = length of s
+m = length of t
+k = number of distinct characters in t.
+*/
