@@ -44,10 +44,8 @@ public:
 
                 i++;
             }
-
             maxLength = max(maxLength, j - i);
         }
-
         return maxLength;
     }
 };
