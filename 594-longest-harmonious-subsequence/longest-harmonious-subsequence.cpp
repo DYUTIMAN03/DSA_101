@@ -31,8 +31,8 @@ public:
 
 
         // for(auto &it : mp){
-        //     int it = it.first();
-        //     if(mp.find(it+1) != mp.end()){
+        //     int x = it.first();
+        //     if(mp.find(x+1) != mp.end()){
         //         result = max(result, mp[minNum] + mp[maxNum]);
         //     }
         // }
