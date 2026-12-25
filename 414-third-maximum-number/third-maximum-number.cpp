@@ -6,7 +6,7 @@ public:
         long long third = LLONG_MIN;
 
         for(auto &num : nums){
-            if(num == first || num == second || num == third) continue;
+            if(num == first || num == second || num == third) continue;  //prevent duplicates
 
             if(num > first){
                 third = second;
