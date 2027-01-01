@@ -23,3 +23,20 @@ public:
     }
 };
 
+/*
+//linear search - simple for loop
+// tc: o(n), sc: o(1)
+
+class Solution {
+public:
+    int firstBadVersion(int n) {
+        for(int i = 1; i <= n; i++) {
+            if(isBadVersion(i)) {
+                return i;
+            }
+        }
+        return -1;
+    }
+};
+
+*/
